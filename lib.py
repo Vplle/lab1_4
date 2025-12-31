@@ -10,7 +10,7 @@ def count_common_elements(*lists):
         common.intersection_update(lst)
 
     return len(common)
-"1"
+"2"
 
 def main():
     list1 = [1, 2, 3, 4]
